@@ -14,7 +14,6 @@
       - docker-compose-v2
     state: present
 
-# Docker network fix: pip/SSL "UNEXPECTED_EOF" errors during image build
 # (MTU 1400 + public DNS). Restart happens via handler only if file changes.
 - name: Create Docker daemon config (MTU + DNS fix)
   copy:
